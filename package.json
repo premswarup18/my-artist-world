@@ -1,0 +1,9 @@
+{
+  "name": "astra-atelier-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium futuristic full-stack AI artist portfolio.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

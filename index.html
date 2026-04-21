@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astra Atelier | Premium Futuristic AI Artist Portfolio</title>
+  <meta
+    name="description"
+    content="A premium futuristic full-stack artist portfolio with dynamic gallery filtering, AI brief generation, quote estimation, learning videos, and public-ready commission features."
+  >
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="Astra Atelier | Premium Futuristic AI Artist Portfolio">
+  <meta
+    property="og:description"
+    content="A public-ready premium artist website with full-stack features, dynamic content, and futuristic presentation."
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://your-domain.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Astra Atelier">
+  <meta
+    name="twitter:description"
+    content="Full-stack AI artist portfolio built for public launch, premium presentation, and stronger conversion."
+  >
+  <link rel="canonical" href="https://your-domain.com/">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+  <div class="glow glow-two" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Astra Atelier home">
+        <span class="brand-mark">A</span>
+        <span class="brand-wordmark">
+          <strong id="brandName">Astra Atelier</strong>
+          <small>Signal-grade visual systems</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        Menu
+      </button>
+
+      <nav class="nav" id="siteNav">
+        <a href="#ai-tools">AI Studio</a>
+        <a href="#work">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#learning">Learning</a>
+        <a href="#community">Signal List</a>
+        <a href="#contact">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero-section" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" id="heroKicker">AI ARTIST | WORLD BUILDER | CREATIVE SYSTEMS</p>
+          <h1 id="heroTitle">A premium futuristic art portfolio built for public attention and client conversion.</h1>
+          <p class="hero-text" id="heroDescription">
+            This full-stack website blends AI art direction, cinematic presentation, and public-ready booking features into one premium experience.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#ai-tools">Open AI Studio</a>
+            <a class="button button-secondary" href="#work">Explore Work</a>
+          </div>
+
+          <div class="stats-grid" id="statsGrid" aria-label="Studio highlights"></div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <article class="hero-portrait">
+            <div class="portrait-image">
+              <span class="portrait-badge">PUBLIC RELEASE READY</span>
+            </div>
+            <div class="portrait-caption">
+              <p class="section-label">Future Signal</p>
+              <h2>Built to feel like a collector-grade launch page, not a template.</h2>
+              <p>
+                Searchable work, server-backed contact, instant estimate flow, AI briefing, and a premium motion-led visual system.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="signal-section reveal">
+        <div class="signal-panel">
+          <div class="signal-head">
+            <p class="section-label">Live Signal Board</p>
+            <span class="signal-hint">Feature choices informed by current 2026 portfolio and web trends.</span>
+          </div>
+          <div class="availability-grid" id="availabilityGrid"></div>
+          <div class="signal-ticker">
+            <div class="signal-track" id="signalTrack"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="studio-section reveal" id="ai-tools">
+        <div class="section-head">
+          <div>
+            <p class="section-label">AI Studio</p>
+            <h2>Full-stack premium features that feel useful in public, not just decorative.</h2>
+          </div>
+        </div>
+
+        <div class="studio-grid">
+          <article class="studio-card vision-card">
+            <p class="meta-label">Neural Brief Engine</p>
+            <h3>Generate a sharper art brief</h3>
+            <form id="visionForm" class="stack-form">
+              <div class="form-grid">
+                <label class="field">
+                  <span>Subject</span>
+                  <input type="text" name="subject" value="a futuristic artist portrait">
+                </label>
+                <label class="field">
+                  <span>Style</span>
+                  <select name="style">
+                    <option value="cinematic editorial">Cinematic editorial</option>
+                    <option value="luxury sci-fi">Luxury sci-fi</option>
+                    <option value="textural future brutalism">Textural future brutalism</option>
+                    <option value="high-fashion concept art">High-fashion concept art</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Mood</span>
+                  <select name="mood">
+                    <option value="luminous and precise">Luminous and precise</option>
+                    <option value="dark and electric">Dark and electric</option>
+                    <option value="soft atmospheric tension">Soft atmospheric tension</option>
+                    <option value="gallery-grade intensity">Gallery-grade intensity</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Deliverable</span>
+                  <select name="deliverable">
+                    <option value="for a premium homepage hero">Homepage hero</option>
+                    <option value="for a campaign key visual">Campaign key visual</option>
+                    <option value="for an album cover rollout">Album cover rollout</option>
+                    <option value="for a Behance case study cover">Behance cover</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="form-actions">
+                <button class="button button-primary" type="submit">Generate Brief</button>
+                <p class="micro-note">Server-powered feature</p>
+              </div>
+            </form>
+
+            <div class="result-card" id="visionResult">
+              <p class="result-title">Neural brief output</p>
+              <p class="result-text">Your generated art brief will appear here.</p>
+            </div>
+          </article>
+
+          <article class="studio-card estimate-card">
+            <p class="meta-label">Commission Estimator</p>
+            <h3>Give visitors a price range instantly</h3>
+            <form id="estimateForm" class="stack-form">
+              <label class="field">
+                <span>Project Type</span>
+                <select name="projectType">
+                  <option value="album-art">Album artwork</option>
+                  <option value="campaign-system">Campaign system</option>
+                  <option value="concept-world">Concept world</option>
+                  <option value="collector-drop">Collector drop</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Complexity</span>
+                <select name="complexity">
+                  <option value="focused">Focused</option>
+                  <option value="elevated">Elevated</option>
+                  <option value="cinematic">Cinematic</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Turnaround</span>
+                <select name="turnaround">
+                  <option value="standard">Standard</option>
+                  <option value="priority">Priority</option>
+                  <option value="express">Express</option>
+                </select>
+              </label>
+
+              <button class="button button-secondary" type="submit">Calculate Estimate</button>
+            </form>
+
+            <div class="result-card" id="estimateResult">
+              <p class="result-title">Estimate range</p>
+              <p class="result-text">Choose options to preview a starting range and timeline.</p>
+            </div>
+          </article>
+
+          <div class="feature-stack" id="featureGrid"></div>
+        </div>
+      </section>
+
+      <section class="gallery-section reveal" id="work">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Portfolio Grid</p>
+            <h2>Searchable, filterable, modal-driven work showcase for public browsing.</h2>
+          </div>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="filter-bar" id="filterBar">
+            <button class="filter-chip is-active" type="button" data-category="all">All</button>
+            <button class="filter-chip" type="button" data-category="portrait">Portrait</button>
+            <button class="filter-chip" type="button" data-category="editorial">Editorial</button>
+            <button class="filter-chip" type="button" data-category="worldbuilding">Worldbuilding</button>
+            <button class="filter-chip" type="button" data-category="campaign">Campaign</button>
+          </div>
+
+          <label class="search-field">
+            <span class="sr-only">Search portfolio</span>
+            <input
+              id="portfolioSearch"
+              type="search"
+              placeholder="Search work or press / to focus"
+              autocomplete="off"
+            >
+          </label>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+      </section>
+
+      <section class="service-section reveal" id="services">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Premium Offer Layer</p>
+            <h2>Public-demanded trust features: clear services, social proof, and a stronger booking signal.</h2>
+          </div>
+        </div>
+
+        <div class="service-grid" id="serviceGrid"></div>
+        <div class="testimonial-grid" id="testimonialGrid"></div>
+      </section>
+
+      <section class="learning-section reveal" id="learning">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Learning Vault</p>
+            <h2>AI and drawing learning videos presented like a curated studio library.</h2>
+          </div>
+        </div>
+
+        <div class="learning-layout">
+          <div class="video-grid" id="videoGrid"></div>
+
+          <aside class="faq-panel">
+            <p class="meta-label">Public-Ready FAQ</p>
+            <h3>Questions people ask before they trust the portfolio.</h3>
+            <div class="faq-grid" id="faqGrid"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="community-section reveal" id="community">
+        <div class="community-grid">
+          <article class="newsletter-card">
+            <p class="section-label">Signal List</p>
+            <h2 id="newsletterTitle">Join the Signal List</h2>
+            <p id="newsletterDescription">
+              Get premium drop alerts, studio notes, and workflow ideas.
+            </p>
+
+            <form id="subscribeForm" class="stack-form">
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required>
+              </label>
+              <label class="consent-row">
+                <input type="checkbox" name="consent" required>
+                <span>I agree to store my email for updates about releases and studio news.</span>
+              </label>
+              <button class="button button-primary" type="submit">Join List</button>
+              <p class="form-status" id="subscribeStatus" role="status" aria-live="polite"></p>
+            </form>
+          </article>
+
+          <article class="spotlight-card">
+            <p class="meta-label">Public Demand Features</p>
+            <h3>Built for how premium creative sites win attention in 2026</h3>
+            <ul class="spotlight-list">
+              <li>Dynamic search and category filtering</li>
+              <li>Quote estimation before contact submission</li>
+              <li>Server-backed portfolio and learning content</li>
+              <li>Privacy-aware public lead capture</li>
+              <li>Immersive premium visual direction with futuristic UI</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section reveal" id="contact">
+        <div class="contact-grid">
+          <article class="contact-card">
+            <p class="section-label">Commission Channel</p>
+            <h2>Let the public book you through a real backend flow.</h2>
+            <div class="contact-links" id="contactLinks"></div>
+            <p class="privacy-copy">
+              Inquiry data is stored only when visitors give explicit consent. The privacy page explains how storage and third-party media work.
+            </p>
+            <a class="button button-secondary" href="privacy.html">Open Privacy Policy</a>
+          </article>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-grid">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" required>
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required>
+              </label>
+              <label class="field">
+                <span>Company / Brand</span>
+                <input type="text" name="company" placeholder="Optional">
+              </label>
+              <label class="field">
+                <span>Project Type</span>
+                <select name="projectType" required>
+                  <option value="">Select project</option>
+                  <option value="Album artwork">Album artwork</option>
+                  <option value="Campaign system">Campaign system</option>
+                  <option value="Concept world">Concept world</option>
+                  <option value="Collector drop">Collector drop</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Budget Range</span>
+              <select name="budget">
+                <option value="">Select budget</option>
+                <option value="$600 - $1,200">$600 - $1,200</option>
+                <option value="$1,200 - $2,500">$1,200 - $2,500</option>
+                <option value="$2,500 - $5,000">$2,500 - $5,000</option>
+                <option value="$5,000+">$5,000+</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Project Brief</span>
+              <textarea
+                name="message"
+                rows="6"
+                placeholder="Share what you want to launch, the mood, deliverables, timeline, and where the work will be used."
+                required
+              ></textarea>
+            </label>
+
+            <label class="consent-row">
+              <input type="checkbox" name="consent" required>
+              <span>I agree to store this inquiry so the artist can review and reply.</span>
+            </label>
+
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Send Inquiry</button>
+              <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><span id="footerBrand">Astra Atelier</span> <span id="year"></span>. Full-stack futuristic portfolio built for public launch.</p>
+      <div class="footer-links">
+        <a href="#ai-tools">AI Studio</a>
+        <a href="#work">Portfolio</a>
+        <a href="#learning">Learning</a>
+        <a href="#community">Signal List</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal" id="portfolioModal" hidden>
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close showcase">Close</button>
+      <div class="modal-image" id="modalImage"></div>
+      <div class="modal-copy">
+        <p class="meta-label" id="modalCategory">Category</p>
+        <h3 id="modalTitle">Project title</h3>
+        <p id="modalSummary">Project summary</p>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

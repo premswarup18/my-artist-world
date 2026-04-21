@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Astra Atelier</title>
+  <meta
+    name="description"
+    content="Privacy policy for the Astra Atelier full-stack artist portfolio."
+  >
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://your-domain.com/privacy.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="glow glow-one" aria-hidden="true"></div>
+
+  <div class="page-shell page-shell--narrow">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Back to home">
+        <span class="brand-mark">A</span>
+        <span class="brand-wordmark">
+          <strong>Astra Atelier</strong>
+          <small>Privacy and public trust</small>
+        </span>
+      </a>
+
+      <nav class="nav nav-static">
+        <a href="index.html#ai-tools">AI Studio</a>
+        <a href="index.html#work">Portfolio</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <main class="policy-page" id="main-content">
+      <section class="policy-hero">
+        <p class="section-label">Privacy Policy</p>
+        <h1>Public-ready does not mean careless with user data.</h1>
+        <p class="hero-text">
+          This full-stack website stores inquiry and newsletter data only when the visitor gives
+          explicit consent. It is designed to stay clear, direct, and easier to understand before launch.
+        </p>
+      </section>
+
+      <section class="policy-grid">
+        <article class="policy-card">
+          <p class="meta-label">What the site stores</p>
+          <h2>Only consented lead data</h2>
+          <p>
+            The backend stores contact inquiries and newsletter signups only after the visitor checks the consent box.
+          </p>
+          <ul>
+            <li>Name, email, optional company, project details, and timestamp for inquiries</li>
+            <li>Email and consent timestamp for newsletter signups</li>
+            <li>No hidden account system and no password storage</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <p class="meta-label">Storage model</p>
+          <h2>Local runtime files by default</h2>
+          <p>
+            In this project, inquiry and subscriber data are written to local JSON files by the Node server. That is enough for development and demos, but a production deployment should move this to a proper database or serverless storage layer.
+          </p>
+        </article>
+
+        <article class="policy-card">
+          <p class="meta-label">Third-party media</p>
+          <h2>Images and video embeds</h2>
+          <p>
+            The site loads portfolio imagery from Unsplash and learning videos from the privacy-enhanced YouTube embed domain. Those services may still receive technical request data such as IP address and browser information.
+          </p>
+          <ul>
+            <li>Images are requested from Unsplash</li>
+            <li>Videos use <strong>youtube-nocookie.com</strong></li>
+            <li>No extra tracking scripts were added by this project</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <p class="meta-label">Before launch</p>
+          <h2>Production checklist</h2>
+          <ul>
+            <li>Replace <strong>artist@portfolio.com</strong> with your real email</li>
+            <li>Replace <strong>https://your-domain.com/</strong> with your real domain</li>
+            <li>Move lead storage to a managed database for real public use</li>
+            <li>Review your hosting provider's logging and retention settings</li>
+          </ul>
+          <p>
+            Return to the <a href="index.html">homepage</a> when you are ready.
+          </p>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
